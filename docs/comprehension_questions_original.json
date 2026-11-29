@@ -1,0 +1,498 @@
+{
+  "g1": [
+    {
+      "text": "Why can observer bias occur without deliberate dishonesty?",
+      "options": [
+        "Observers may unconsciously interpret behaviour in ways that fit their expectations.",
+        "Observers are required to alter findings whenever behaviour is difficult to classify.",
+        "Observers cannot record behaviour unless participants explain their actions first.",
+        "Observers normally use different criteria because consistency is not important."
+      ],
+      "correct": "Observers may unconsciously interpret behaviour in ways that fit their expectations."
+    },
+    {
+      "text": "How do clear behavioural criteria help reduce observer bias?",
+      "options": [
+        "They allow each observer to decide independently what behaviour should count.",
+        "They reduce the amount of personal judgement required when behaviour is recorded.",
+        "They prevent observers from comparing their classifications after an observation.",
+        "They guarantee that participants will behave identically during every observation."
+      ],
+      "correct": "They reduce the amount of personal judgement required when behaviour is recorded."
+    },
+    {
+      "text": "What does inter-rater reliability allow researchers to assess?",
+      "options": [
+        "Whether participants understand the purpose of the study before observation begins.",
+        "Whether different observers record and classify the same behaviour consistently.",
+        "Whether the observed behaviour can be caused by a particular experimental variable.",
+        "Whether a study's findings can automatically be generalised to a larger population."
+      ],
+      "correct": "Whether different observers record and classify the same behaviour consistently."
+    },
+    {
+      "text": "What might frequent disagreement between observers suggest?",
+      "options": [
+        "The participants probably changed their behaviour because they were being observed.",
+        "The study contains too many observers to produce useful behavioural information.",
+        "The behavioural criteria may be unclear or interpreted differently by observers.",
+        "The observed behaviour cannot be investigated through any research method."
+      ],
+      "correct": "The behavioural criteria may be unclear or interpreted differently by observers."
+    },
+    {
+      "text": "Why does the lecture recommend comparing observations from multiple observers?",
+      "options": [
+        "It can reveal whether differences in records result from inconsistent interpretation.",
+        "It ensures that observers never have expectations about the research question.",
+        "It allows researchers to control the circumstances in which behaviour occurs.",
+        "It removes the need to define the behaviour being recorded in advance."
+      ],
+      "correct": "It can reveal whether differences in records result from inconsistent interpretation."
+    },
+    {
+      "text": "What is the purpose of combining clear criteria with inter-rater reliability?",
+      "options": [
+        "To establish that every observation is completely free from human error.",
+        "To determine whether participants behaved naturally in every research setting.",
+        "To reduce and identify inconsistencies caused by how behaviour is recorded.",
+        "To guarantee that observations can be generalised to every population."
+      ],
+      "correct": "To reduce and identify inconsistencies caused by how behaviour is recorded."
+    }
+  ],
+  "g2": [
+    {
+      "text": "Why can archival research provide access to large amounts of information without direct interaction with participants?",
+      "options": [
+        "Researchers examine records or data sets that were already collected.",
+        "Researchers can recreate missing information by interviewing every person represented.",
+        "Researchers only examine records from people who have agreed to join the new study.",
+        "Researchers collect new information from each person before examining existing records."
+      ],
+      "correct": "Researchers examine records or data sets that were already collected."
+    },
+    {
+      "text": "Why could academic records be useful for investigating factors associated with completing a college education?",
+      "options": [
+        "They may contain information about completion time, grades, course loads, and extracurricular involvement.",
+        "They guarantee that all students experienced identical educational conditions.",
+        "They contain only information specifically collected for the current research question.",
+        "They allow researchers to determine why every student succeeded or struggled."
+      ],
+      "correct": "They may contain information about completion time, grades, course loads, and extracurricular involvement."
+    },
+    {
+      "text": "What important limitation follows from researchers having no control over what information was originally collected?",
+      "options": [
+        "Researchers must recruit new participants whenever an existing record is incomplete.",
+        "Researchers cannot add an important variable if it was never included in the original records.",
+        "Researchers cannot use archival records when studying relationships between variables.",
+        "Researchers must discard records whenever the original purpose differs from the current study."
+      ],
+      "correct": "Researchers cannot add an important variable if it was never included in the original records."
+    },
+    {
+      "text": "Why might archival research require less time and money than collecting comparable information directly?",
+      "options": [
+        "Researchers can use information that already exists instead of recruiting people and gathering it again.",
+        "Researchers can guarantee that existing records contain every measure needed for the new study.",
+        "Researchers do not need to consider whether the existing information is relevant to their question.",
+        "Researchers can change the original records before analysing them."
+      ],
+      "correct": "Researchers can use information that already exists instead of recruiting people and gathering it again."
+    },
+    {
+      "text": "Why can comparing records from different sources be difficult?",
+      "options": [
+        "Different sources may contain information collected using different procedures.",
+        "Different sources always contain identical variables but different participant names.",
+        "Researchers are not allowed to use more than one source in archival research.",
+        "Records from different sources cannot contain enough information for psychological research."
+      ],
+      "correct": "Different sources may contain information collected using different procedures."
+    },
+    {
+      "text": "What should researchers do before relying on an existing data set for a research question?",
+      "options": [
+        "Determine whether the available information is suitable and consistent enough to address the question.",
+        "Assume that a large amount of existing information will answer any research question.",
+        "Replace records that do not contain the variables needed for the intended analysis.",
+        "Collect new information from every person before using any existing records."
+      ],
+      "correct": "Determine whether the available information is suitable and consistent enough to address the question."
+    }
+  ],
+  "g4_degraded": [
+    {
+      "text": "Why can cross-sectional research examine age differences without requiring researchers to wait for participants to grow older?",
+      "options": [
+        "Different age groups are studied during the same period.",
+        "The same participants are measured repeatedly until every age is represented.",
+        "Researchers remove generational differences before collecting the data.",
+        "Participants are followed until they reach the oldest age in the study."
+      ],
+      "correct": "Different age groups are studied during the same period."
+    },
+    {
+      "text": "What is the main practical advantage of a cross-sectional design described in the lecture?",
+      "options": [
+        "It allows age groups to be compared without maintaining the study for many years.",
+        "It prevents participants from belonging to different generations.",
+        "It provides detailed information about changes within each individual.",
+        "It eliminates the need to recruit separate groups of participants."
+      ],
+      "correct": "It allows age groups to be compared without maintaining the study for many years."
+    },
+    {
+      "text": "Why can a difference between younger and older participants be difficult to interpret?",
+      "options": [
+        "The participants may differ because their generations experienced different social and cultural conditions.",
+        "The participants cannot be compared because they are measured at the same point in time.",
+        "The older participants are always less likely to provide accurate research information.",
+        "The younger participants necessarily have fewer relevant experiences than the older participants."
+      ],
+      "correct": "The participants may differ because their generations experienced different social and cultural conditions."
+    },
+    {
+      "text": "What alternative explanation does the same-sex marriage example provide for differences between age groups?",
+      "options": [
+        "People become less supportive as they age, regardless of their social environment.",
+        "Older people may have developed their attitudes under a different social climate.",
+        "Younger people are always more affected by research questions than older people.",
+        "Attitudes toward marriage cannot be measured reliably across different age groups."
+      ],
+      "correct": "Older people may have developed their attitudes under a different social climate."
+    },
+    {
+      "text": "Why can a cross-sectional study not establish from the same-sex marriage example that people become less supportive as they age?",
+      "options": [
+        "It compares different people from different generations rather than following the same individuals.",
+        "It follows the same people but measures their attitudes only once every decade.",
+        "It measures attitudes only among older participants and excludes younger participants.",
+        "It prevents researchers from identifying differences between age groups."
+      ],
+      "correct": "It compares different people from different generations rather than following the same individuals."
+    },
+    {
+      "text": "Why would longitudinal research be better suited to addressing the cohort explanation?",
+      "options": [
+        "It follows the same individuals over time, reducing concern that generation differences explain the results.",
+        "It compares more age groups during the same period, increasing the number of cohorts.",
+        "It avoids measuring attitudes because attitudes change too quickly to study longitudinally.",
+        "It ensures that participants from different generations have identical social experiences."
+      ],
+      "correct": "It follows the same individuals over time, reducing concern that generation differences explain the results."
+    }
+  ],
+  "g5_degraded": [
+    {
+      "text": "Why does longitudinal research allow researchers to examine changes within individuals?",
+      "options": [
+        "The same people are measured repeatedly as they reach different ages.",
+        "Different age groups are compared after being measured only once.",
+        "Researchers select a new group whenever participants reach a later age.",
+        "Participants from different generations are given identical social experiences."
+      ],
+      "correct": "The same people are measured repeatedly as they reach different ages."
+    },
+    {
+      "text": "Why can longitudinal research be useful when studying risk factors for disease?",
+      "options": [
+        "Researchers can follow large groups over time and examine which characteristics are associated with later outcomes.",
+        "Researchers can eliminate all factors that might influence the development of disease.",
+        "Researchers can determine the cause of disease without measuring participants repeatedly.",
+        "Researchers can avoid following participants once the initial characteristics have been recorded."
+      ],
+      "correct": "Researchers can follow large groups over time and examine which characteristics are associated with later outcomes."
+    },
+    {
+      "text": "What problem with age comparisons is reduced when researchers follow the same people over time?",
+      "options": [
+        "Differences between generations may otherwise be mistaken for effects of ageing.",
+        "Older participants may always provide less accurate information than younger participants.",
+        "Different age groups cannot be measured at the same time during a longitudinal study.",
+        "Age related changes cannot be studied unless participants belong to different generations."
+      ],
+      "correct": "Differences between generations may otherwise be mistaken for effects of ageing."
+    },
+    {
+      "text": "Why does comparing younger and older people at one point in time create a cohort problem?",
+      "options": [
+        "The age groups may have grown up under different social and cultural conditions.",
+        "The younger and older groups are necessarily measured using different variables.",
+        "Each age group contains participants who have already completed the same number of assessments.",
+        "The groups cannot provide information about their characteristics at the time of measurement."
+      ],
+      "correct": "The age groups may have grown up under different social and cultural conditions."
+    },
+    {
+      "text": "Why is attrition particularly important in a longitudinal study?",
+      "options": [
+        "Participants who leave may differ from those who remain, changing the composition of the sample.",
+        "Participants who remain are automatically more representative than the original sample.",
+        "Attrition prevents researchers from measuring the same individuals more than once.",
+        "Attrition means that researchers no longer need to monitor whether the sample represents the population."
+      ],
+      "correct": "Participants who leave may differ from those who remain, changing the composition of the sample."
+    },
+    {
+      "text": "Why do longitudinal researchers often recruit large numbers of participants at the beginning?",
+      "options": [
+        "They expect that some participants will drop out before the study is completed.",
+        "They need every participant to belong to a different generation.",
+        "They want to avoid collecting repeated information from individual participants.",
+        "They expect that larger samples will remove the need for repeated measurements."
+      ],
+      "correct": "They expect that some participants will drop out before the study is completed."
+    }
+  ],
+  "f2": [
+    {
+      "text": "According to the lecture, why does scientific research rely on empirical evidence rather than intuition?",
+      "options": [
+        "Empirical evidence is grounded in observations that can be examined repeatedly.",
+        "Empirical evidence prevents researchers from changing explanations over time.",
+        "Empirical evidence depends mainly on the authority of experienced researchers.",
+        "Empirical evidence guarantees that every psychological claim is correct."
+      ],
+      "correct": "Empirical evidence is grounded in observations that can be examined repeatedly."
+    },
+    {
+      "text": "Why does the example of someone crying illustrate a problem for psychologists?",
+      "options": [
+        "Observable behaviour can always reveal the exact reason behind it.",
+        "The same observable behaviour can have different possible underlying reasons.",
+        "People who display emotional behaviour usually refuse to participate in research.",
+        "Psychologists cannot observe behaviour when a person is experiencing strong emotion."
+      ],
+      "correct": "The same observable behaviour can have different possible underlying reasons."
+    },
+    {
+      "text": "Why are systematic methods especially important when studying infants?",
+      "options": [
+        "Infants tend to provide less detailed answers than adult participants.",
+        "Infants cannot explain the reasons for their behaviour themselves.",
+        "Infants are generally excluded from psychological research involving behaviour.",
+        "Infants can only be studied when researchers already know the correct explanation."
+      ],
+      "correct": "Infants cannot explain the reasons for their behaviour themselves."
+    },
+    {
+      "text": "How does scientific research help psychology deal with preconceived ideas?",
+      "options": [
+        "It preserves widely accepted explanations until most people reject them.",
+        "It allows researchers to test explanations against observations and revise them.",
+        "It replaces personal experience with the opinions of recognised authorities.",
+        "It prevents researchers from considering explanations that conflict with tradition."
+      ],
+      "correct": "It allows researchers to test explanations against observations and revise them."
+    },
+    {
+      "text": "According to the lecture, why might research be useful when deciding whether to fund a programme?",
+      "options": [
+        "Research can identify which programmes and features are linked with better outcomes.",
+        "Research guarantees that programmes with appealing goals will succeed.",
+        "Research allows decision makers to ignore differences between programmes.",
+        "Research shows that effective programmes always produce the same outcomes."
+      ],
+      "correct": "Research can identify which programmes and features are linked with better outcomes."
+    },
+    {
+      "text": "What distinction does the lecture make between facts and opinions?",
+      "options": [
+        "Facts are widely accepted beliefs, whereas opinions come from individual researchers.",
+        "Facts are personal judgements, whereas opinions are based on repeated observations.",
+        "Facts are observable realities, whereas opinions may or may not be accurate judgements.",
+        "Facts and opinions differ only in how confidently people express them."
+      ],
+      "correct": "Facts are observable realities, whereas opinions may or may not be accurate judgements."
+    }
+  ],
+  "f3": [
+    {
+      "text": "Why does the lecture describe deductive and inductive reasoning as working together in science?",
+      "options": [
+        "One begins with general ideas and the other builds general ideas from observations.",
+        "Both begin with general ideas and avoid using observations to test them.",
+        "Both begin with observations but produce completely different kinds of data.",
+        "One is used only after researchers have rejected every existing theory."
+      ],
+      "correct": "One begins with general ideas and the other builds general ideas from observations."
+    },
+    {
+      "text": "What happens when researchers use deductive reasoning to test a hypothesis?",
+      "options": [
+        "They begin with observations and create a broad explanation from them.",
+        "They begin with a general idea and determine what should be observed if it is correct.",
+        "They collect unrelated observations until a theory appears automatically.",
+        "They assume that a logical conclusion must be correct before gathering evidence."
+      ],
+      "correct": "They begin with a general idea and determine what should be observed if it is correct."
+    },
+    {
+      "text": "Why can a deductive argument still produce a wrong conclusion?",
+      "options": [
+        "The observations used in deduction can never be examined empirically.",
+        "The researchers may use too many observations when testing the hypothesis.",
+        "The starting hypothesis may be incorrect even though the reasoning is logical.",
+        "Deductive reasoning requires researchers to use broad generalisations that cannot be tested."
+      ],
+      "correct": "The starting hypothesis may be incorrect even though the reasoning is logical."
+    },
+    {
+      "text": "What does the fruit example demonstrate about inductive reasoning?",
+      "options": [
+        "Several supporting observations can still lead to a generalisation that is too broad.",
+        "Inductive reasoning always produces correct conclusions when observations are direct.",
+        "A single observation is sufficient to establish any general scientific explanation.",
+        "Observations involving several examples cannot be used to construct generalisations."
+      ],
+      "correct": "Several supporting observations can still lead to a generalisation that is too broad."
+    },
+    {
+      "text": "Why are case studies closely associated with inductive reasoning in the lecture?",
+      "options": [
+        "They begin with hypotheses that researchers test under controlled conditions.",
+        "They gather extensive observations and use them to identify patterns and new ideas.",
+        "They avoid observations so that researchers can concentrate on existing theories.",
+        "They rely mainly on logical conclusions derived from already established hypotheses."
+      ],
+      "correct": "They gather extensive observations and use them to identify patterns and new ideas."
+    },
+    {
+      "text": "Why does experimental research place greater emphasis on deductive reasoning?",
+      "options": [
+        "Researchers begin with hypotheses and test predictions derived from those ideas.",
+        "Researchers collect observations without forming any predictions beforehand.",
+        "Researchers develop theories only after observing every possible behaviour.",
+        "Researchers use experiments mainly to construct broad generalisations from examples."
+      ],
+      "correct": "Researchers begin with hypotheses and test predictions derived from those ideas."
+    }
+  ],
+  "f4_degraded": [
+    {
+      "text": "Why are case studies particularly useful when researchers investigate rare characteristics?",
+      "options": [
+        "They allow detailed study of a phenomenon that may be difficult to investigate in a large group.",
+        "They ensure that unusual characteristics are distributed evenly across the population.",
+        "They allow researchers to determine whether rare characteristics occur in most people.",
+        "They provide more representative evidence because fewer individuals are selected."
+      ],
+      "correct": "They allow detailed study of a phenomenon that may be difficult to investigate in a large group."
+    },
+    {
+      "text": "What produces the main strength of the case study approach?",
+      "options": [
+        "Researchers can examine a particular case in considerable depth.",
+        "Researchers can compare many different populations during one study.",
+        "Researchers can remove unusual characteristics from the individuals studied.",
+        "Researchers can determine whether findings apply automatically to everyone."
+      ],
+      "correct": "Researchers can examine a particular case in considerable depth."
+    },
+    {
+      "text": "Why does the detailed nature of a case study create a problem for generalisation?",
+      "options": [
+        "Detailed information cannot be collected from people with common characteristics.",
+        "The people studied may be unusual and therefore unlike most of the population.",
+        "Generalisation requires researchers to study several cases at exactly the same time.",
+        "Researchers must avoid applying any finding from one person to another person."
+      ],
+      "correct": "The people studied may be unusual and therefore unlike most of the population."
+    },
+    {
+      "text": "What does the term generalising mean in the lecture?",
+      "options": [
+        "Using detailed findings about one person to explain only that person's behaviour.",
+        "Collecting several observations from one unusual case over an extended period.",
+        "Applying findings from a research project to a larger population.",
+        "Comparing one case study with another study that uses the same research method."
+      ],
+      "correct": "Applying findings from a research project to a larger population."
+    },
+    {
+      "text": "Why can a case study provide extensive information without providing strong evidence about the average person?",
+      "options": [
+        "The case may contain characteristics that distinguish it from most people.",
+        "Case studies usually contain less information than studies involving large groups.",
+        "Researchers cannot observe unusual characteristics closely enough during a case study.",
+        "The information collected in a case study cannot be used to develop explanations."
+      ],
+      "correct": "The case may contain characteristics that distinguish it from most people."
+    },
+    {
+      "text": "When does the lecture suggest that limited generalisability becomes a serious concern?",
+      "options": [
+        "When researchers want to understand a rare phenomenon in considerable depth.",
+        "When researchers want to use one specific case to draw conclusions about a broad population.",
+        "When researchers collect detailed information from an individual over an extended period.",
+        "When researchers use a case study to develop explanations about a particular phenomenon."
+      ],
+      "correct": "When researchers want to use one specific case to draw conclusions about a broad population."
+    }
+  ],
+  "f6_degraded": [
+    {
+      "text": "Why does a researcher remain unobtrusive during naturalistic observation?",
+      "options": [
+        "To increase the amount of control over when and where behaviour occurs.",
+        "To reduce the chance that being observed will change the behaviour being studied.",
+        "To ensure that every participant performs the same behaviour during observation.",
+        "To make it possible to determine which variable causes a particular behaviour."
+      ],
+      "correct": "To reduce the chance that being observed will change the behaviour being studied."
+    },
+    {
+      "text": "What does the police car example illustrate about naturalistic observation?",
+      "options": [
+        "People may behave differently when they become aware that they are being observed.",
+        "People always drive more carefully when researchers collect naturalistic data.",
+        "Driving behaviour cannot be examined accurately outside controlled conditions.",
+        "Naturalistic observation gives researchers complete control over environmental influences."
+      ],
+      "correct": "People may behave differently when they become aware that they are being observed."
+    },
+    {
+      "text": "Why can naturalistic observation have greater ecological validity than a controlled setting?",
+      "options": [
+        "It allows researchers to eliminate all factors that influence behaviour.",
+        "It allows behaviour to be studied in circumstances that are more realistic.",
+        "It guarantees that participants will behave identically across different settings.",
+        "It allows researchers to manipulate behaviour without participants noticing."
+      ],
+      "correct": "It allows behaviour to be studied in circumstances that are more realistic."
+    },
+    {
+      "text": "Why might a researcher spend a long period waiting without collecting useful observations?",
+      "options": [
+        "Naturalistic observation gives the researcher limited control over when the behaviour occurs.",
+        "Naturalistic observation requires researchers to observe only behaviours that occur repeatedly.",
+        "Naturalistic observation prevents researchers from studying behaviour in realistic environments.",
+        "Naturalistic observation requires every participant to complete the same task before observation."
+      ],
+      "correct": "Naturalistic observation gives the researcher limited control over when the behaviour occurs."
+    },
+    {
+      "text": "What is the trade-off between realism and control described in the lecture?",
+      "options": [
+        "More realistic observation can come with less control over the factors affecting behaviour.",
+        "More realistic observation always requires less time and money than controlled research.",
+        "Greater control makes behaviour more natural because participants forget they are being studied.",
+        "Greater realism allows researchers to determine cause and effect without experimental manipulation."
+      ],
+      "correct": "More realistic observation can come with less control over the factors affecting behaviour."
+    },
+    {
+      "text": "Why can comparisons between multiple observers help strengthen naturalistic observation?",
+      "options": [
+        "They show whether different observers recorded behaviour consistently.",
+        "They guarantee that observers will never have expectations about the research.",
+        "They give researchers greater control over when the observed behaviour occurs.",
+        "They allow researchers to replace natural settings with controlled environments."
+      ],
+      "correct": "They show whether different observers recorded behaviour consistently."
+    }
+  ]
+}

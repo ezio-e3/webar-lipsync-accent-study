@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.local.example
+.vercel
+certificates/
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+public/videos/*.mp4
+analysis/output*/

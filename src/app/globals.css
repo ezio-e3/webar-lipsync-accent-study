@@ -1,0 +1,107 @@
+:root {
+  /* One fixed dark theme for every participant - not the phone's light/dark
+     setting. Several screens use white text, which was invisible on a light-
+     mode phone, and identical presentation across devices is part of
+     standardised conditions. */
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  color-scheme: dark;
+}
+
+html {
+  height: 100%;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100%;
+  /* Keeps page content (instructions, forms) below the status bar, notch
+     or Dynamic Island - viewportFit "cover" (layout.tsx) lets the page draw
+     behind them otherwise. Full-screen AR views are position: fixed and
+     handle safe areas themselves. */
+  padding-top: calc(env(safe-area-inset-top) + 24px);
+  padding-bottom: env(safe-area-inset-bottom);
+  display: flex;
+  flex-direction: column;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}
+
+/* Comfortable, consistent controls for participants: at least 44px touch
+   targets (Apple/Google minimum) and 16px text. Inline styles still override
+   where a screen needs a specific look. */
+button {
+  min-height: 44px;
+  padding: 10px 18px;
+  font-size: 16px;
+  color: #fff;
+  background: #3a3a4a;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* 16px minimum stops iOS Safari zooming the page when a field is focused. */
+input,
+textarea {
+  font-size: 16px;
+  padding: 8px 10px;
+  color: #fff;
+  background: #1c1c26;
+  border: 1px solid #444;
+  border-radius: 6px;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  /* Same size next to long and short labels (flex rows were squeezing it). */
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+p,
+li,
+label {
+  line-height: 1.45;
+}
+
+h2 {
+  margin-bottom: 12px;
+}
+
+p {
+  margin-bottom: 10px;
+}
